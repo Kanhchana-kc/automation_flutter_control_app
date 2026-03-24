@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "105655359064",
+    "firebase_url": "https://automation-6e373-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "automation-6e373",
+    "storage_bucket": "automation-6e373.firebasestorage.app"
+    
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105655359064:android:695f7b4ccd070083715c2d",
+        "android_client_info": {
+          "package_name": "com.kc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuVoiI8yVj2d8G9q1XbjALmpVCtmA4rTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
